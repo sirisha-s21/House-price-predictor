@@ -1,0 +1,12 @@
+===== Model Evaluation =====
+Mean Absolute Error (MAE): 44.52240138046086
+Mean Squared Error (MSE): 11719.820080242054
+R² Score: 0.4636082379629036
+
+===== Coefficients Interpretation =====
+Intercept: -48.61887516331568
+Coefficients (area, rooms, location): [ 5.48196649e-02  2.73090862e+01 -1.26857710e-03]
+Interpretation:
+- For each additional sqft of area, price changes by ~0.05 units.
+- For each additional room (BHK), price changes by ~27.31 units.
+- Location coefficient encodes impact of neighborhoods on price.
