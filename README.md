@@ -30,4 +30,3 @@ A simple Machine Learning + Tkinter GUI project that predicts house prices (Beng
 
 ## Notes
 - This project uses **Linear Regression** for prediction.
-- You can expand it by adding more features from the dataset (bathrooms, BHK, etc.).
