@@ -1,7 +1,7 @@
-# Indian House Price Predictor
+# House Price Predictor
 
 ## Description
-A simple Machine Learning + Tkinter GUI project that predicts house prices in India (Bengaluru dataset).
+A simple Machine Learning + Tkinter GUI project that predicts house prices (Bengaluru dataset).
 
 ## Requirements
 - Python 3.x
